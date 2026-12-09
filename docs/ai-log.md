@@ -5,6 +5,67 @@
 2026-12-09
 
 ### Build
+Build 2
+
+### What I asked
+create branch and push and create pr
+
+### What came back
+Preparing the existing `build-2` branch for commit and push, then opening a pull request into `main`.
+
+### What was wrong or what I changed
+The `build-2` branch already existed locally.
+
+### Verification
+Pending commit, push, and pull request creation.
+
+---
+
+### Date
+2026-12-09
+
+### Build
+Build 2
+
+### What I asked
+lets start with the build 2
+Explain what needs to build and the requirements
+
+### What came back
+An explanation of the Build 2 search, filtering, sorting, backlog, and testing requirements.
+
+### What was wrong or what I changed
+No source changes were made.
+
+### Verification
+Reviewed the Build 2 milestone requirements in `docs/milestones.md`.
+
+---
+
+### Date
+2026-12-09
+
+### Build
+Build 2
+
+### What I asked
+build
+
+### What came back
+Implemented pure event search/filter/sort functions, a stable custom merge sort, discovery acceptance criteria, milestone checklist items, and focused tests.
+
+### What was wrong or what I changed
+No existing event schema was present, so Build 2 now documents its discovery fields: title, description, category, location, YYYY-MM-DD date, priceMinor, capacity, and sold.
+
+### Verification
+`npm.cmd test` passed all 16 tests on Node.js v26.15.0. `git diff --check` passed.
+
+---
+
+### Date
+2026-12-09
+
+### Build
 Build 1
 
 ### What I asked

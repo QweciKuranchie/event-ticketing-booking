@@ -14,6 +14,14 @@ The course specification defines nine builds. Each build follows: gap lesson, pr
 | 8 | Refunds, waitlist, expiry and a real test suite | Refund policy, cancellation, timed waitlist offers, booking expiry and debugging exercise |
 | 9 | QR check-in, CI and security | Signed QR tickets, staff check-in, forged and repeated scans rejected, security headers, rate limiting, tests on every push, demo-ready project |
 
+## Build 2: search and sorting
+
+- [ ] Search events by title and description.
+- [ ] Filter by category, location, date range, price range, and availability.
+- [ ] Sort by title, date, and price using the custom merge sort.
+- [ ] Add discovery user-story acceptance criteria.
+- [ ] Test search, combined filters, sorting, immutability, and edge cases.
+
 ## Build 1: domain core
 
 - [ ] Verify Node.js is version 22.13.0 or newer.
