@@ -11,13 +11,13 @@ Build 2
 create branch and push and create pr
 
 ### What came back
-Preparing the existing `build-2` branch for commit and push, then opening a pull request into `main`.
+Committed and pushed the existing `build-2` branch. A pull request could not be submitted because GitHub requires an authenticated session.
 
 ### What was wrong or what I changed
-The `build-2` branch already existed locally.
+The branch already existed locally. The desktop GitHub session is signed out, no GitHub CLI is installed, and the available GitHub integration is read-only.
 
 ### Verification
-Pending commit, push, and pull request creation.
+Commit `244d8d0` is on `origin/build-2`. GitHub's PR creation page redirects to sign-in; use https://github.com/QweciKuranchie/event-ticketing-booking/pull/new/build-2 after signing in.
 
 ---
 
