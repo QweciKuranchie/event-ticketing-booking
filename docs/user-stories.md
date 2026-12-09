@@ -14,6 +14,14 @@ These are starter stories derived from the three product roles in the capstone b
 - As an attendee, I want to cancel a booking and receive the applicable refund.
 - As an attendee, I want to join a waitlist when an event is sold out.
 
+### Event discovery acceptance criteria
+- Search matches event titles and descriptions without case sensitivity; blank search text returns all events.
+- Attendees can filter by category, location, inclusive date range, inclusive price range in minor currency units, and ticket availability.
+- Multiple filters combine with AND semantics.
+- Attendees can sort results by title, date, or price in ascending or descending order.
+- Search, filtering, and sorting return results without changing the original event list.
+- Event discovery uses `title`, `description`, `category`, `location`, `date` (`YYYY-MM-DD`), `priceMinor`, `capacity`, and `sold` fields.
+
 ## Staff
 - As staff, I want to scan tickets at the door for events assigned to me.
 - As staff, I want the system to reject invalid or repeated check-ins.
